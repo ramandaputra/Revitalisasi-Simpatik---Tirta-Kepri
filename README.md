@@ -1,6 +1,6 @@
 # SIMPATIK V3.0 — Management Information System for Performance Monitoring & Analysis
 
-A web-based management information system developed for **PERUMDA Air Minum Tirta Kepri**. SIMPATIK V2.0 modernizes the legacy application into Laravel 13 while maintaining compatibility with existing operational data and legacy application endpoints.
+A web-based management information system developed for **PERUMDA Air Minum Tirta Kepri**. SIMPATIK V3.0 modernizes the legacy application into Laravel 13 while maintaining compatibility with existing operational data and legacy application endpoints.
 
 The system integrates executive dashboards, SCADA telemetry, performance evaluation, technical operations, financial monitoring, WebGIS, and field work order management.
 
@@ -368,9 +368,9 @@ The following improvements are reasonable next development priorities:
 
 ---
 
-# SIMPATIK V2.0 — Sistem Informasi Manajemen Pemantauan & Analisis Kinerja
+# SIMPATIK V3.0 — Sistem Informasi Manajemen Pemantauan & Analisis Kinerja
 
-Aplikasi sistem informasi manajemen berbasis web yang dikembangkan untuk **PERUMDA Air Minum Tirta Kepri**. SIMPATIK V2.0 memodernisasi aplikasi lama menjadi Laravel 13 dengan tetap mempertahankan kompatibilitas terhadap data operasional dan sejumlah endpoint aplikasi sebelumnya.
+Aplikasi sistem informasi manajemen berbasis web yang dikembangkan untuk **PERUMDA Air Minum Tirta Kepri**. SIMPATIK V3.0 memodernisasi aplikasi lama menjadi Laravel 13 dengan tetap mempertahankan kompatibilitas terhadap data operasional dan sejumlah endpoint aplikasi sebelumnya.
 
 Sistem ini mengintegrasikan dashboard eksekutif, telemetri SCADA, evaluasi kinerja, operasional teknik, pemantauan keuangan, WebGIS, dan manajemen pekerjaan lapangan.
 
